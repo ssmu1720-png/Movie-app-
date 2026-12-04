@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0a2540" />
+      <stop offset="55%" stop-color="#041022" />
+      <stop offset="100%" stop-color="#030812" />
+    </radialGradient>
+    <linearGradient id="cyanNeon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5f3fc" />
+      <stop offset="50%" stop-color="#67e8f9" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="glassRing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+
+  <!-- Subtle outer cyan glass ring -->
+  <circle cx="256" cy="256" r="184" fill="none" stroke="url(#glassRing)" stroke-width="14" />
+  <circle cx="256" cy="256" r="158" fill="#041224" fill-opacity="0.85" stroke="#22d3ee" stroke-opacity="0.2" stroke-width="2" />
+
+  <!-- Cinema play triangle with clean rounded silhouette -->
+  <path
+    d="M214 174 C214 162 227 155 237 161 L354 235 C364 241 364 257 354 263 L237 337 C227 343 214 336 214 324 Z"
+    fill="url(#cyanNeon)"
+  />
+
+  <!-- Street graffiti cyan underline swoop -->
+  <path
+    d="M158 378 Q256 350 354 374"
+    fill="none"
+    stroke="#67e8f9"
+    stroke-width="12"
+    stroke-linecap="round"
+    opacity="0.9"
+  />
+</svg>
